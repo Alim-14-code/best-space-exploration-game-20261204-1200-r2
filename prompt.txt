@@ -1,0 +1,1 @@
+Build the best space exploration game: pilot a survey ship across a procedurally generated star chart, scan and survey worlds to bank survey data, spend that data on upgrades and refuel at stations, and open a gated deep sector with richer worlds — a complete keyboard-and-mouse canvas game that runs offline from its own files.
